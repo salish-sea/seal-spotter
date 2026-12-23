@@ -1,0 +1,35 @@
+# The matching service, api.sealspotter.net. docs/deploy.md says how it is set up.
+app = "seal-spotter"
+primary_region = "sjc"
+
+[build]
+  dockerfile = "service/Dockerfile"
+  [build.args]
+    MIEWID = "0"
+
+[env]
+  SITE_ORIGINS = "https://sealspotter.net,https://www.sealspotter.net"
+  # Secrets, set with `fly secrets set`: S3_BUCKET, MEDIA_URL, AWS_REGION, AWS_ACCESS_KEY_ID,
+  # AWS_SECRET_ACCESS_KEY, GOOGLE_CLIENT_ID, REVIEWERS, SESSION_KEY.
+
+# One machine: it holds the SQLite file, and two copies of that would disagree.
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    path = "/api/health"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "30s"
+
+[mounts]
+  source = "seal_data"
+  destination = "/data"
+
+[[vm]]
+  size = "shared-cpu-2x"
+  memory = "2gb"

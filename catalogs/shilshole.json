@@ -1,0 +1,19 @@
+{
+  "about": "How to read the slide deck 'Named seals of Shilshole Bay'. 'codes' settles the slides whose title disagrees with the deck's own index: the index and Brooke Lin's site agree, so they win. null means the slide's code already belongs to another seal, and a curator has to assign one.",
+  "catalog": "shilshole",
+  "credit": "Scott Veirs and Brooke Lin, Beam Reach",
+  "license": "",
+  "codes": {
+    "Dolly": "SB-040",
+    "Noir": "SB-041",
+    "Belly": "SB-042",
+    "McLaren": "SB-043",
+    "Mocha": "SB-039",
+    "Bruiser": "SB-044",
+    "Neanderthal": "SB-045",
+    "Whiskers": null,
+    "Espresso": null,
+    "Magma (slide 42)": null
+  },
+  "skip_images": { "25": [1, 2], "27": [3], "36": [6] }
+}

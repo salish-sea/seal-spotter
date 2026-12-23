@@ -1,0 +1,5 @@
+*
+!service
+!tools/export_miewid.py
+**/__pycache__
+**/*.egg-info

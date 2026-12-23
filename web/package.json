@@ -1,0 +1,23 @@
+{
+  "name": "seal-spotter-web",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/work-sans": "^5.2.0",
+    "exifreader": "^4.30.0",
+    "lit": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/google.accounts": "^0.0.18",
+    "typescript": "^7.1.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.0"
+  }
+}

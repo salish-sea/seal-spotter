@@ -1,0 +1,12 @@
+{
+  "spots": {
+    "slope": 0.8573,
+    "intercept": -5.5426,
+    "photos": 276
+  },
+  "miewid-msv3+spots": {
+    "slope": 2.0787,
+    "intercept": -8.4068,
+    "photos": 276
+  }
+}
